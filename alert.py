@@ -11,8 +11,8 @@ SYMBOLS = {
     "BTCUSD": "BTC-USD",
     "GOLD (XAUUSD)": "GC=F",
 }
-FAST = 9
-SLOW = 20
+FAST = 5
+SLOW = 13
 STATE_FILE = "state.json"
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 IST = timezone(timedelta(hours=5, minutes=30))
