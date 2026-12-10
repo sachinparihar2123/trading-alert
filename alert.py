@@ -9,7 +9,7 @@ CHAT_ID = os.environ["CHAT_ID"]
 # Name shown in message : (data source, symbol)
 SYMBOLS = {
     "BTCUSD (Bitstamp)": ("bitstamp", "btcusd"),
-    "GOLD XAUUSD": ("yahoo", "XAUUSD=X"),
+        "GOLD (futures)": ("yahoo", "GC=F"),
 }
 
 FAST = 9
